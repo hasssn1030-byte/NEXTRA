@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA — Learn Without Borders",
+  "description": "Integrated online education SaaS platform connecting students, teachers, and parents with live virtual classrooms, Paymob payments, auditable teacher settlements, visual CMS, and WhatsApp AI Assistant.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

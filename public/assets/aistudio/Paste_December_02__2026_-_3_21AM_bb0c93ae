@@ -1,0 +1,2226 @@
+# NEXORA — COMPLETE MASTER PROJECT PROMPT
+## Full Educational Platform, Frontend, Backend, Admin Panel, Financial System & AI Automation
+
+---
+
+# 1. PROJECT OVERVIEW
+
+Build a complete, professional, scalable educational SaaS platform named:
+
+**NEXORA**
+
+**Tagline: Learn Without Borders**
+
+NEXORA is an integrated online education platform connecting students, teachers, and parents through a professional educational environment.
+
+The platform must include:
+
+1. Public website.
+2. Independent Student Application.
+3. Independent Teacher Application.
+4. Independent Parent Application.
+5. Complete Admin Control Panel.
+6. Financial Management and Settlement System.
+7. Live Virtual Classroom.
+8. WhatsApp AI Assistant and Automation.
+9. Complete Backend and Database.
+10. Notifications and Messaging System.
+11. Content Management System.
+12. Roles and Permissions System.
+13. Reports, Analytics, and Audit Logs.
+
+This is not a simple educational website.
+
+It must be developed as a complete production-ready educational platform with independent interfaces, secure workflows, real database integration, and centralized administration.
+
+Do not create a frontend-only demonstration.
+
+All buttons, forms, dashboards, charts, menus, filters, payments, and workflows must connect to actual backend functionality.
+
+---
+
+# 2. DESIGN IDENTITY AND VISUAL STYLE
+
+Use the previously approved NEXORA reference design image as the primary visual source.
+
+Preserve the approved design's:
+- Overall appearance.
+- Layout proportions.
+- Screen dimensions.
+- Card sizes.
+- Spacing.
+- Navigation structure.
+- Rounded corners.
+- Shadows.
+- Typography hierarchy.
+- Icon style.
+- Colors.
+- Visual balance.
+
+Do not redesign the approved interface without authorization.
+
+## Brand Colors
+
+- Navy Blue: #173D6A
+- Primary Blue: #3185D8
+- Green: #269B69
+- White: #FFFFFF
+- Background Gray: #F5F7FA
+
+Use these colors consistently across all platform interfaces.
+
+## Typography
+
+- Arabic: Cairo.
+- English: Inter.
+
+Support:
+- Arabic RTL.
+- English LTR.
+- Proper responsive typography.
+- Consistent font weights.
+- Readable mobile layouts.
+
+## Design Requirements
+
+- Premium SaaS appearance.
+- Modern educational technology aesthetic.
+- Clean and organized layouts.
+- Professional dashboards.
+- Rounded cards and buttons.
+- Subtle shadows.
+- Clear visual hierarchy.
+- Consistent icons.
+- Professional tables.
+- Interactive charts.
+- Clear notifications.
+- Responsive layouts.
+- Excellent mobile usability.
+
+The mobile experience is a priority.
+
+Do not make mobile pages look like compressed desktop pages.
+
+---
+
+# 3. PUBLIC WEBSITE — BEFORE LOGIN
+
+The public website must not expose private platform features.
+
+Visitors must NOT see:
+- Teacher profiles.
+- Teacher search results.
+- Teacher prices.
+- Private booking pages.
+- Teacher dashboards.
+- Student dashboards.
+- Parent dashboards.
+- Administrative tools.
+- Private financial information.
+
+The public website must introduce NEXORA professionally.
+
+## Public Homepage
+
+Include:
+
+1. Professional navigation bar.
+2. NEXORA logo.
+3. Main hero section.
+4. Brand tagline.
+5. Educational introduction.
+6. Educational stages.
+7. Subjects and educational categories.
+8. Platform features.
+9. How NEXORA works.
+10. About NEXORA.
+11. Platform advantages.
+12. Approved public testimonials and ratings.
+13. Frequently asked questions.
+14. Contact information.
+15. Footer.
+16. Login button.
+17. Create Account button.
+
+All content must be editable from the Admin Panel.
+
+## Public Pages
+
+- Home.
+- About Us.
+- How It Works.
+- Educational Stages.
+- Subjects.
+- FAQ.
+- Contact.
+- Terms and Conditions.
+- Privacy Policy.
+- Cancellation Policy.
+- Refund Policy.
+
+## Public Navigation
+
+Display only:
+- Home.
+- About.
+- How It Works.
+- Educational Stages.
+- FAQ.
+- Contact.
+- Login.
+- Create Account.
+
+Do not display administrative links.
+
+Do not display private teacher information or prices before authentication.
+
+---
+
+# 4. AUTHENTICATION AND REGISTRATION
+
+When a visitor selects Create Account, display three independent account types:
+
+1. Student.
+2. Teacher.
+3. Parent.
+
+Each registration process must have its own fields and validation.
+
+## Student Registration
+
+- Full name.
+- Email.
+- Phone number.
+- Password.
+- Password confirmation.
+- Educational stage.
+- Grade.
+- Terms acceptance.
+- Verification.
+
+Generate a unique Student ID.
+
+## Teacher Registration
+
+- Full name.
+- Email.
+- Phone.
+- Password.
+- Qualifications.
+- Educational experience.
+- Subjects.
+- Educational stages.
+- Certificates.
+- Profile picture.
+- Professional information.
+
+Teacher accounts must go through an administrative verification and approval process before appearing in student discovery results.
+
+## Parent Registration
+
+- Full name.
+- Email.
+- Phone number.
+- Password.
+- Verification.
+- Terms acceptance.
+
+## Authentication Requirements
+
+- Secure login.
+- Logout.
+- Password recovery.
+- Email or phone verification.
+- Secure sessions.
+- Account status.
+- Login history.
+- Role-based redirection.
+- Optional multi-factor authentication.
+
+After login, redirect each user to their own application.
+
+Never mix student, teacher, and parent interfaces.
+
+---
+
+# 5. STUDENT APPLICATION
+
+Create a completely independent Student Dashboard.
+
+A student must only access student-specific functions.
+
+Teacher information must appear only in approved teacher discovery, booking, and learning contexts.
+
+## 5.1 Student Home Dashboard
+
+Display:
+
+- Welcome message.
+- Student profile picture.
+- Notifications.
+- Upcoming lessons.
+- Completed lessons.
+- Total learning hours.
+- Weekly activity.
+- Learning statistics.
+- Next lesson.
+- Available teachers.
+- Favorite teachers.
+- Weekly schedule.
+- Quick access cards.
+
+## 5.2 Teacher Discovery
+
+Allow students to discover available, approved teachers after login.
+
+Search filters:
+
+- Subject.
+- Educational stage.
+- Grade.
+- Teacher name.
+- Rating.
+- Price.
+- Lesson duration.
+- Individual lessons.
+- Group lessons.
+- Availability.
+- Sorting.
+
+## 5.3 Teacher Profile
+
+Display:
+
+- Teacher photo.
+- Name.
+- Biography.
+- Qualifications.
+- Experience.
+- Subjects.
+- Educational stages.
+- Rating.
+- Reviews.
+- Available lesson types.
+- Lesson prices.
+- Duration.
+- Availability calendar.
+- Booking button.
+
+Only verified and approved teachers should be publicly discoverable inside the authenticated student application.
+
+## 5.4 Booking System
+
+Students can:
+
+- Select a teacher.
+- Select a subject.
+- Select a lesson type.
+- Select a date.
+- Select an available time.
+- Review booking details.
+- View the total price.
+- Apply discount codes.
+- Confirm booking.
+- Complete payment.
+
+Prevent double booking and scheduling conflicts.
+
+## 5.5 Student Payment System
+
+Integrate Paymob.
+
+Support payment methods available through the connected Paymob account, including Vodafone Cash where available.
+
+Features:
+
+- Payment method selection.
+- Checkout.
+- Payment confirmation.
+- Transaction history.
+- Digital receipts.
+- Failed payment handling.
+- Payment retry.
+- Refund requests.
+- Booking-payment reconciliation.
+
+Never mark a payment as successful based only on a frontend response.
+
+Use verified payment callbacks and server-side confirmation.
+
+## 5.6 Student Lessons
+
+Separate lesson categories:
+
+- Upcoming.
+- Completed.
+- Cancelled.
+
+Lesson details:
+
+- Teacher.
+- Subject.
+- Date.
+- Time.
+- Duration.
+- Lesson type.
+- Booking status.
+- Payment status.
+- Attendance.
+- Classroom access.
+- Lesson summary.
+
+## 5.7 Student Calendar
+
+- Daily view.
+- Weekly view.
+- Monthly view.
+- Upcoming lessons.
+- Completed lessons.
+- Notifications.
+- Schedule changes.
+
+## 5.8 Student Homework
+
+- New assignments.
+- Previous assignments.
+- Assignment descriptions.
+- Due dates.
+- File attachments.
+- Upload answers.
+- Submission status.
+- Grades.
+- Teacher feedback.
+
+## 5.9 Learning Materials
+
+- PDF files.
+- Images.
+- Documents.
+- Educational videos.
+- Links.
+- Downloadable resources.
+- Subject organization.
+- Lesson organization.
+
+## 5.10 Student Messages
+
+- Conversations with relevant teachers.
+- Text messages.
+- File attachments.
+- Message notifications.
+- Conversation history.
+
+## 5.11 Favorites
+
+- Save teachers.
+- Remove favorites.
+- Access saved teacher profiles.
+
+## 5.12 Reviews and Ratings
+
+After eligible lessons:
+
+- Star ratings.
+- Written reviews.
+- Review history.
+- Review moderation.
+
+## 5.13 Student Profile and Settings
+
+- Personal details.
+- Profile photo.
+- Student ID.
+- Educational stage.
+- Grade.
+- Password.
+- Language.
+- Notifications.
+- Security.
+- Support.
+- Logout.
+
+---
+
+# 6. TEACHER APPLICATION
+
+Create a completely independent Teacher Dashboard.
+
+Teachers must never access administrative functions.
+
+## 6.1 Teacher Overview
+
+Display:
+
+- Welcome message.
+- Profile image.
+- Verification status.
+- Total students.
+- Today's lessons.
+- Upcoming bookings.
+- Completed lessons.
+- Rating.
+- Total earnings.
+- Available earnings.
+- Pending earnings.
+- Held earnings.
+- Settlement status.
+- Notifications.
+
+## 6.2 Teacher Professional Profile
+
+- Profile picture.
+- Full name.
+- Biography.
+- Qualifications.
+- Certificates.
+- Experience.
+- Subjects.
+- Educational stages.
+- Languages.
+- Introduction video.
+- Reviews.
+- Verification status.
+
+## 6.3 Subjects and Educational Levels
+
+- Manage subjects.
+- Manage grades.
+- Manage educational stages.
+- Request new subjects.
+- Track approval status.
+
+## 6.4 Pricing and Lesson Duration
+
+- Individual lesson prices.
+- Group lesson prices.
+- Lesson duration.
+- Subject-based pricing.
+- Pricing restrictions configured by administrators.
+
+## 6.5 Availability Calendar
+
+- Daily availability.
+- Weekly availability.
+- Monthly availability.
+- Add available times.
+- Edit availability.
+- Block dates.
+- Prevent scheduling conflicts.
+
+## 6.6 Create Individual Lessons
+
+Fields:
+
+- Lesson title.
+- Subject.
+- Grade.
+- Student.
+- Description.
+- Duration.
+- Price.
+- Date.
+- Time.
+- Educational files.
+
+## 6.7 Create Group Lessons
+
+- Group lesson title.
+- Subject.
+- Description.
+- Price per student.
+- Duration.
+- Date.
+- Time.
+- Maximum participants.
+- Available seats.
+- Registered students.
+
+## 6.8 Booking Management
+
+- New bookings.
+- Confirmed bookings.
+- Upcoming lessons.
+- Completed lessons.
+- Cancelled bookings.
+- Student details.
+- Booking information.
+- Payment status.
+
+## 6.9 Student Management
+
+- Student list.
+- Search.
+- Student profiles.
+- Lesson history.
+- Attendance.
+- Homework.
+- Grades.
+- Learning progress.
+- Educational notes.
+
+## 6.10 Attendance
+
+- Mark present.
+- Mark absent.
+- Mark late.
+- Confirm lesson completion.
+- Attendance history.
+
+## 6.11 Homework Management
+
+- Create assignments.
+- Assign to individual students.
+- Assign to groups.
+- Add descriptions.
+- Upload files.
+- Set due dates.
+- Review submissions.
+- Grade assignments.
+- Add feedback.
+- Request resubmission.
+
+## 6.12 Educational Materials
+
+- Upload PDF.
+- Upload images.
+- Upload documents.
+- Add video links.
+- Organize materials.
+- Connect materials to subjects and lessons.
+
+## 6.13 Reviews
+
+- Overall rating.
+- Review count.
+- Student feedback.
+- Review history.
+
+## 6.14 Teacher Messages
+
+- Student conversations.
+- Text.
+- Files.
+- Notifications.
+
+## 6.15 Teacher Earnings
+
+Display separate financial balances:
+
+- Pending.
+- Available.
+- Held.
+- In Settlement.
+- Paid.
+- Reversed.
+
+Display:
+
+- Gross lesson value.
+- Platform commission.
+- Applicable payment fees.
+- Net teacher earnings.
+- Transaction history.
+
+## 6.16 Teacher Settlements
+
+- Weekly settlement history.
+- Upcoming settlements.
+- Settlement amount.
+- Settlement status.
+- Payment reference.
+- Settlement date.
+- Settlement details.
+
+## 6.17 Teacher Electronic Wallet
+
+- Wallet provider.
+- Wallet number.
+- Account holder name.
+- Verification status.
+- Update wallet information.
+- Secure change verification.
+
+Teachers must not directly change their financial ledger or settlement status.
+
+## 6.18 Teacher Settings
+
+- Personal information.
+- Professional information.
+- Password.
+- Notifications.
+- Language.
+- Security.
+- Support.
+- Logout.
+
+---
+
+# 7. PARENT APPLICATION
+
+Create a separate Parent Dashboard.
+
+Parents must access only parental monitoring and management functions.
+
+## 7.1 Parent Home
+
+Display:
+
+- Welcome message.
+- Number of linked children.
+- Upcoming lessons.
+- Attendance summary.
+- Academic progress.
+- Homework status.
+- Recent reports.
+- Teacher feedback.
+- Notifications.
+
+## 7.2 Link Children
+
+- Link using Student ID.
+- Submit linking request.
+- Secure verification.
+- Manage multiple children.
+- Switch between child profiles.
+- Unlink through authorized procedures.
+
+Linking must require appropriate authorization and verification.
+
+## 7.3 Child Profiles
+
+Each child has:
+
+- Name.
+- Profile picture.
+- Educational stage.
+- Grade.
+- Subjects.
+- Associated teachers.
+- Lessons.
+- Academic progress.
+
+## 7.4 Children's Schedules
+
+- Daily schedule.
+- Weekly schedule.
+- Monthly schedule.
+- Teacher name.
+- Subject.
+- Lesson date.
+- Lesson time.
+- Status.
+
+## 7.5 Attendance Reports
+
+- Present.
+- Absent.
+- Late.
+- Completed lessons.
+- Attendance statistics.
+- Date filters.
+
+## 7.6 Academic Progress
+
+- Subject progress.
+- Learning hours.
+- Completed lessons.
+- Assignment grades.
+- Performance indicators.
+- Strengths.
+- Improvement areas.
+- Teacher feedback.
+
+## 7.7 Homework Tracking
+
+- New assignments.
+- Submitted assignments.
+- Pending assignments.
+- Overdue assignments.
+- Grades.
+- Teacher comments.
+
+## 7.8 Reports
+
+- Weekly reports.
+- Monthly reports.
+- Attendance reports.
+- Academic progress.
+- Grades.
+- Homework.
+- Teacher feedback.
+- Downloadable PDF reports.
+
+Each child must have an independent report.
+
+## 7.9 Teacher Information
+
+Parents can view relevant teachers connected to their children.
+
+Display:
+
+- Teacher name.
+- Photo.
+- Subjects.
+- Qualifications.
+- Relevant feedback.
+- Authorized communication.
+
+## 7.10 Notifications
+
+- Upcoming lessons.
+- Attendance.
+- New assignments.
+- Overdue homework.
+- Academic reports.
+- Teacher feedback.
+- Schedule changes.
+
+## 7.11 Parent Settings
+
+- Personal information.
+- Contact details.
+- Password.
+- Language.
+- Notification preferences.
+- Security.
+- Support.
+- Logout.
+
+---
+
+# 8. LIVE VIRTUAL CLASSROOM
+
+Build a complete integrated online classroom.
+
+It must be a functional real-time learning environment.
+
+## Video and Audio
+
+- Teacher video.
+- Student video.
+- Microphone.
+- Camera.
+- Mute and unmute.
+- Enable and disable camera.
+- Connection status.
+
+## Interactive Whiteboard
+
+- Drawing.
+- Pen.
+- Eraser.
+- Colors.
+- Shapes.
+- Text.
+- Mathematical equations.
+- Image insertion.
+- Multiple pages.
+- Clear board.
+- Undo and redo.
+
+## Collaboration
+
+- Screen sharing.
+- Classroom chat.
+- File sharing.
+- Participants list.
+- Raise hand.
+- Teacher controls.
+- Student permissions.
+
+## Lesson Management
+
+- Start lesson.
+- Attendance confirmation.
+- Lesson timer.
+- End lesson.
+- Lesson summary.
+- Homework assignment.
+- Attendance record.
+
+Use a suitable real-time communication infrastructure.
+
+Classroom permissions must distinguish teachers, students, and authorized participants.
+
+---
+
+# 9. COMPLETE ADMINISTRATION PANEL
+
+Create a separate, secure Admin Panel.
+
+Suggested administrative URL:
+
+https://nexora.com/secure-control
+
+The administrative URL must not appear in public website navigation, public pages, student applications, teacher applications, or parent applications.
+
+Use secure authentication, role-based permissions, and additional protection for privileged administrative accounts.
+
+## Main Admin Sections
+
+1. Admin Overview.
+2. User Management.
+3. Student Management.
+4. Teacher Management.
+5. Parent Management.
+6. Teacher Verification.
+7. Subject Management.
+8. Educational Stages.
+9. Booking Management.
+10. Individual Lessons.
+11. Group Lessons.
+12. Live Classroom Management.
+13. Homework Management.
+14. Educational Files.
+15. Messages.
+16. Reviews and Ratings.
+17. Subscription Management.
+18. Complaints and Support.
+19. Notifications.
+20. Public Website Management.
+21. Student App Customization.
+22. Teacher App Customization.
+23. Parent App Customization.
+24. Website and App Builder.
+25. Financial Management.
+26. Settlements.
+27. Payouts.
+28. Refunds.
+29. Reconciliation.
+30. Reports.
+31. User Roles and Permissions.
+32. Audit Logs.
+33. General Settings.
+34. WhatsApp AI Control Center.
+
+---
+
+# 10. COMPLETE WEBSITE AND APPLICATION CONTENT MANAGEMENT
+
+Create a powerful CMS and visual customization system.
+
+The Super Admin must be able to control all configurable frontend content without requiring a developer for ordinary content changes.
+
+Support:
+
+- Text editing.
+- Title editing.
+- Description editing.
+- Image replacement.
+- Logo replacement.
+- Icon replacement.
+- Button labels.
+- Button links.
+- Background colors.
+- Text colors.
+- Card colors.
+- Typography settings.
+- Available font sizes.
+- Spacing.
+- Border radius.
+- Shadows.
+- Section ordering.
+- Section visibility.
+- Adding sections.
+- Removing sections.
+- Adding cards.
+- Removing cards.
+- Editing navigation.
+- Editing footer.
+- Arabic content.
+- English content.
+
+## Public Website CMS
+
+The Admin must control:
+
+- Homepage.
+- Header.
+- Navigation.
+- Hero section.
+- Educational stages.
+- Subject categories.
+- Platform features.
+- How It Works.
+- About Us.
+- Testimonials.
+- FAQ.
+- Contact.
+- Footer.
+- Terms.
+- Privacy.
+- Cancellation policies.
+- Refund policies.
+
+## Student App Customization
+
+The Admin must control all configurable content and layouts in:
+
+- Student homepage.
+- Statistics cards.
+- Upcoming lessons.
+- Teacher discovery.
+- Search results.
+- Teacher profiles.
+- Booking.
+- Checkout.
+- Payment pages.
+- Booking confirmation.
+- Lesson details.
+- Calendar.
+- Homework.
+- Learning materials.
+- Messages.
+- Favorites.
+- Reviews.
+- Payment history.
+- Profile.
+- Settings.
+- Navigation.
+
+## Teacher App Customization
+
+The Admin must control all configurable content and layouts in:
+
+- Teacher homepage.
+- Statistics.
+- Professional profile.
+- Subjects.
+- Educational levels.
+- Pricing forms.
+- Availability calendar.
+- Lesson creation.
+- Group lesson creation.
+- Bookings.
+- Students.
+- Attendance.
+- Homework.
+- Files.
+- Reviews.
+- Earnings.
+- Settlements.
+- Electronic wallet.
+- Messages.
+- Settings.
+- Navigation.
+
+## Parent App Customization
+
+The Admin must control all configurable content and layouts in:
+
+- Parent homepage.
+- Child linking.
+- Child profiles.
+- Children management.
+- Schedules.
+- Attendance.
+- Progress.
+- Weekly reports.
+- Monthly reports.
+- Homework tracking.
+- Teacher feedback.
+- Notifications.
+- PDF report presentation.
+- Messages.
+- Settings.
+- Navigation.
+
+## Visual Page Builder
+
+Create a page editor with:
+
+- Page selection.
+- Section selection.
+- Element selection.
+- Content editing.
+- Image selection.
+- Style configuration.
+- Drag-and-drop section ordering.
+- Preview.
+- Save draft.
+- Publish.
+- Version history.
+- Restore previous version.
+
+Allow the Admin to preview:
+
+- Mobile.
+- Desktop.
+- Arabic RTL.
+- English LTR.
+
+Keep the approved NEXORA design as the default template.
+
+Support configurable templates and layouts without allowing ordinary CMS editing to break application functionality.
+
+## Feature Flags
+
+Allow authorized administrators to enable or disable available platform features.
+
+Examples:
+
+- Student registration.
+- Teacher registration.
+- Parent registration.
+- Individual lessons.
+- Group lessons.
+- Payments.
+- Messaging.
+- Homework.
+- Live classroom.
+- Reviews.
+- Subscriptions.
+- Teacher applications.
+- New subject requests.
+- Parent-child linking.
+
+Use appropriate maintenance messages when a service is temporarily unavailable.
+
+---
+
+# 11. USER AND TEACHER MANAGEMENT
+
+## Student Management
+
+- View students.
+- Search.
+- Filter.
+- Create accounts.
+- Edit profiles.
+- Update educational details.
+- Suspend.
+- Reactivate.
+- Manage account status.
+- Review bookings.
+- Review payments.
+- Review complaints.
+- View activity history.
+
+## Teacher Management
+
+- View teachers.
+- Create teacher accounts.
+- Edit profiles.
+- Manage subjects.
+- Manage grades.
+- Manage pricing within authorized limits.
+- Review verification documents.
+- Approve teachers.
+- Reject applications.
+- Request additional documents.
+- Suspend.
+- Reactivate.
+- Manage ratings.
+- Review lessons.
+- Review students.
+- Review earnings and settlements.
+
+## Parent Management
+
+- View parents.
+- Create accounts.
+- Edit accounts.
+- Suspend.
+- Reactivate.
+- Manage linked children.
+- Review linking requests.
+- Review support requests.
+
+Account deletion must follow data retention, privacy, and financial record requirements.
+
+---
+
+# 12. SUBJECTS AND EDUCATIONAL MANAGEMENT
+
+- Create subjects.
+- Edit subjects.
+- Disable subjects.
+- Manage descriptions.
+- Manage images.
+- Manage icons.
+- Manage educational stages.
+- Manage grades.
+- Connect subjects to stages.
+- Review requests for new subjects.
+- Approve requests.
+- Reject requests.
+- Manage teacher subject eligibility.
+
+---
+
+# 13. BOOKINGS AND LESSON MANAGEMENT
+
+## Booking Administration
+
+- All bookings.
+- Booking search.
+- Filters.
+- Student details.
+- Teacher details.
+- Subject.
+- Date.
+- Time.
+- Price.
+- Payment status.
+- Booking status.
+- Cancellation management.
+- Dispute review.
+
+## Individual Lessons
+
+- Create.
+- Edit.
+- Review.
+- Cancel.
+- Attendance.
+- Lesson status.
+- Lesson details.
+
+## Group Lessons
+
+- Create.
+- Edit.
+- Cancel.
+- Manage capacity.
+- Manage seats.
+- Manage participants.
+- Manage attendance.
+- Manage registrations.
+
+Prevent overlapping schedules and duplicate bookings.
+
+---
+
+# 14. FINANCIAL MANAGEMENT AND SETTLEMENT SYSTEM
+
+This is one of the most important parts of NEXORA.
+
+Build a professional financial administration system.
+
+The system must clearly distinguish between:
+
+1. Student payment.
+2. Platform revenue and commission.
+3. Teacher earnings.
+4. Settlement approval.
+5. Actual external payout.
+6. Payout verification.
+
+Never imply that Paymob automatically transfers teacher earnings.
+
+## 14.1 Financial Overview
+
+Display:
+
+- Total student payments.
+- Successful payments.
+- Failed payments.
+- Pending payments.
+- Platform commission.
+- Payment processing fees.
+- Teacher earnings.
+- Outstanding teacher balances.
+- Available balances.
+- Held balances.
+- Settlement balances.
+- Paid settlements.
+- Pending payouts.
+- Refunds.
+- Financial charts.
+- Period-based reports.
+
+## 14.2 Paymob Transactions
+
+- Transaction ID.
+- Booking ID.
+- Student.
+- Associated teacher.
+- Gross amount.
+- Payment fee.
+- Payment method.
+- Date.
+- Payment reference.
+- Status.
+- Failure details.
+- Refund status.
+
+## 14.3 Teacher Earnings Ledger
+
+For every eligible lesson, record:
+
+- Teacher.
+- Student.
+- Booking.
+- Lesson value.
+- Platform commission.
+- Applicable payment fees.
+- Net teacher earnings.
+- Earning date.
+- Eligibility status.
+
+Use an auditable financial ledger.
+
+## 14.4 Teacher Outstanding Balances
+
+Separate:
+
+- Pending.
+- Available.
+- Held.
+- In Settlement.
+- Paid.
+- Reversed.
+
+Prevent double counting between balances.
+
+## 14.5 Weekly Settlement Batches
+
+- Create weekly batches.
+- Select settlement period.
+- Identify eligible earnings.
+- Group eligible earnings by teacher.
+- Calculate payable amounts.
+- Display transaction details.
+- Review exceptions.
+- Exclude disputed or ineligible earnings.
+- Submit for approval.
+
+## 14.6 Settlement Review
+
+Display:
+
+- Batch ID.
+- Settlement period.
+- Teacher list.
+- Number of lessons.
+- Gross earnings.
+- Commission.
+- Fees.
+- Net amount.
+- Exceptions.
+- Reviewer notes.
+
+## 14.7 Settlement Approval
+
+Require authorized approval.
+
+Separate preparation, approval, transfer execution, and verification responsibilities.
+
+## 14.8 Teacher Wallet Details
+
+- Wallet provider.
+- Wallet number.
+- Account holder.
+- Verification status.
+- Last update.
+- Change history.
+
+Sensitive wallet information must be protected and displayed only to authorized personnel.
+
+## 14.9 Manual External Payout
+
+The payout workflow:
+
+1. Select approved settlement.
+2. Select teacher.
+3. Confirm verified wallet details.
+4. Confirm payout amount.
+5. Record transfer execution.
+6. Record external transfer reference.
+7. Upload transfer evidence.
+8. Record transfer operator.
+9. Send for independent verification.
+
+## 14.10 Payout Verification
+
+A separate authorized reviewer must verify:
+
+- Teacher identity.
+- Wallet details.
+- Amount.
+- Transfer reference.
+- Evidence.
+
+Possible statuses:
+
+- Pending.
+- Processing.
+- Paid.
+- Failed.
+- Partial.
+- Reversed.
+- Rejected.
+- Verification Required.
+
+Only mark a payout as Paid after the required verification is completed.
+
+## 14.11 Refund Management
+
+- Refund requests.
+- Booking reference.
+- Student.
+- Original payment.
+- Requested amount.
+- Refund reason.
+- Review.
+- Approval.
+- Rejection.
+- Refund execution.
+- Refund confirmation.
+
+Record refunds through appropriate financial ledger entries.
+
+## 14.12 Financial Reconciliation
+
+- Paymob reconciliation.
+- Booking reconciliation.
+- Teacher ledger reconciliation.
+- Settlement reconciliation.
+- Payout reconciliation.
+- Unmatched transactions.
+- Discrepancy reports.
+- Correction records.
+
+## 14.13 Commission and Fees Configuration
+
+- Platform commission.
+- Payment processing fees.
+- Commission calculation rules.
+- Teacher net earnings rules.
+- Weekly settlement settings.
+- Minimum payout threshold.
+- Eligibility periods.
+- Holding periods.
+- Refund rules.
+- Currency settings.
+
+Configuration changes must not silently rewrite historical financial transactions.
+
+## 14.14 Financial Audit Logs
+
+Record:
+
+- Financial action.
+- Administrator.
+- Previous value.
+- New value.
+- Reason.
+- Timestamp.
+- Related transaction.
+- Approval record.
+
+Never allow unauthorized deletion of historical financial records.
+
+---
+
+# 15. WHATSAPP AI ASSISTANT
+
+Create a dedicated system called:
+
+**NEXORA AI WhatsApp Assistant**
+
+The system must use the official WhatsApp Business Platform Cloud API.
+
+It must connect to NEXORA's real backend and database.
+
+Do not use unofficial WhatsApp automation methods.
+
+## 15.1 WhatsApp Recipients
+
+Support all three user roles:
+
+- Teachers.
+- Students.
+- Parents.
+
+Users must be able to provide and verify their WhatsApp numbers and manage their messaging consent.
+
+## 15.2 Automatic Booking Confirmation
+
+When a booking is successfully confirmed, send relevant WhatsApp notifications.
+
+### Teacher Notification
+
+Include:
+
+- Teacher name.
+- Student name.
+- Subject.
+- Educational grade.
+- Lesson date.
+- Lesson time.
+- Duration.
+- Lesson type.
+- Booking reference.
+
+### Student Notification
+
+Include:
+
+- Student name.
+- Teacher.
+- Subject.
+- Date.
+- Time.
+- Duration.
+- Booking status.
+- Classroom access information when available.
+
+### Parent Notification
+
+If the parent is linked to the student and has opted into notifications, send:
+
+- Child name.
+- Teacher.
+- Subject.
+- Lesson date.
+- Lesson time.
+- Booking status.
+
+## 15.3 Automatic Reminders
+
+Implement three reminder categories:
+
+1. Daily schedule summary.
+2. Reminder 24 hours before a lesson.
+3. Reminder 60 minutes before a lesson.
+
+Daily summaries must use individually configurable delivery times.
+
+Each user can configure:
+
+- Enable or disable daily summary.
+- Preferred delivery time.
+- Preferred language.
+- Reminder preferences.
+- Quiet hours.
+
+## 15.4 Cancellation and Rescheduling Alerts
+
+When a lesson is cancelled:
+
+- Notify the teacher.
+- Notify the student.
+- Notify the linked parent when enabled.
+- Cancel pending reminders.
+
+When a lesson is rescheduled:
+
+- Notify all relevant recipients.
+- Include the old and new schedule.
+- Cancel outdated reminders.
+- Generate new reminders.
+
+## 15.5 AI Conversational Assistant
+
+The AI must understand incoming WhatsApp messages and respond naturally in Arabic and English.
+
+It must have access to authorized, role-specific NEXORA information.
+
+### Teacher Questions
+
+- What are my lessons today?
+- What are my lessons tomorrow?
+- Who booked a lesson?
+- What is my weekly schedule?
+- What are my available earnings?
+- What is my next settlement status?
+- Show my lesson history.
+
+### Student Questions
+
+- When is my next lesson?
+- Who is my teacher?
+- Has my booking been confirmed?
+- Has my payment succeeded?
+- How do I join the classroom?
+- What homework do I have?
+
+### Parent Questions
+
+- When does my child have a lesson?
+- Did my child attend?
+- Does my child have new homework?
+- What is the latest progress report?
+- What are my child's upcoming lessons?
+
+The AI must only access information authorized for the authenticated WhatsApp user.
+
+Never reveal another user's private information.
+
+## 15.6 AI Knowledge Base
+
+Create an editable knowledge base containing:
+
+- Platform information.
+- Frequently asked questions.
+- Booking policies.
+- Payment policies.
+- Cancellation policies.
+- Refund policies.
+- Lesson procedures.
+- Classroom instructions.
+- Support information.
+
+Administrators can add, edit, and remove knowledge base entries.
+
+The AI must not invent information.
+
+If it cannot answer confidently, transfer the conversation to authorized support staff.
+
+## 15.7 WhatsApp Admin Control Center
+
+Create a dedicated administration section:
+
+WhatsApp AI Control Center.
+
+Include:
+
+- WhatsApp connection status.
+- AI status.
+- Message analytics.
+- Conversation management.
+- Message templates.
+- Booking notifications.
+- Daily summaries.
+- Reminder scheduling.
+- Cancellation alerts.
+- Rescheduling alerts.
+- Failed messages.
+- Delivery logs.
+- Webhook status.
+- AI knowledge base.
+- Automation rules.
+- Staff handover.
+- WhatsApp settings.
+
+Administrators must be able to:
+
+- Enable or disable the assistant.
+- Enable or disable individual automations.
+- Edit message templates.
+- Change delivery times.
+- Configure recipients.
+- Configure language.
+- Configure AI behavior.
+- Configure escalation rules.
+- View message status.
+- Retry failed messages.
+- Review usage and costs.
+
+## 15.8 Technical Requirements
+
+- Official WhatsApp Cloud API.
+- Approved message templates where required.
+- Webhook integration.
+- Message delivery tracking.
+- Duplicate message prevention.
+- Retry policies.
+- Message queue.
+- Scheduled jobs.
+- User consent management.
+- Quiet-hour management.
+- Secure AI access to platform data.
+- Conversation history protection.
+
+Respect WhatsApp messaging policies and applicable privacy requirements.
+
+---
+
+# 16. NOTIFICATIONS SYSTEM
+
+Build a unified notification system.
+
+## Student Notifications
+
+- Booking confirmation.
+- Payment confirmation.
+- Upcoming lessons.
+- Homework.
+- Teacher messages.
+- Schedule changes.
+- Cancellations.
+
+## Teacher Notifications
+
+- New booking.
+- Booking changes.
+- Student messages.
+- Lesson reminders.
+- Homework submissions.
+- Settlement updates.
+- Payout updates.
+
+## Parent Notifications
+
+- Child lesson reminders.
+- Attendance.
+- Homework.
+- Progress reports.
+- Teacher feedback.
+- Schedule changes.
+
+Support:
+
+- In-app notifications.
+- WhatsApp notifications.
+- Email notifications where configured.
+
+Allow users to manage preferences.
+
+---
+
+# 17. SUBSCRIPTION MANAGEMENT
+
+Administrators can:
+
+- Create subscription plans.
+- Edit plans.
+- Disable plans.
+- Configure prices.
+- Configure duration.
+- Configure features.
+- Manage active subscriptions.
+- Manage expired subscriptions.
+- Manage renewals.
+- Review invoices.
+- Manage cancellations.
+
+Do not assume that subscriptions replace the student lesson payment model.
+
+Keep subscription rules configurable.
+
+---
+
+# 18. SUPPORT AND COMPLAINTS
+
+Create a professional support management system.
+
+Features:
+
+- Support tickets.
+- Complaints.
+- Ticket categories.
+- Priority.
+- Assigned staff.
+- User information.
+- Related booking.
+- Attachments.
+- Responses.
+- Ticket status.
+- Resolution.
+- Reopening.
+- Reports.
+
+Allow authorized staff to handle support requests.
+
+---
+
+# 19. ADMIN ROLES AND PERMISSIONS
+
+Create a Super Admin role with full platform control.
+
+Suggested roles:
+
+- Super Admin.
+- Website Manager.
+- Student App Manager.
+- Teacher App Manager.
+- Parent App Manager.
+- User Manager.
+- Teacher Verification Officer.
+- Booking Manager.
+- Content Manager.
+- Support Manager.
+- Finance Viewer.
+- Finance Operator.
+- Settlement Approver.
+- Payout Reviewer.
+- Auditor.
+
+Permissions must be configurable.
+
+Available permissions:
+
+- View.
+- Create.
+- Edit.
+- Delete.
+- Approve.
+- Reject.
+- Publish.
+- Export.
+- Manage permissions.
+
+Separate financial approval and payout verification duties.
+
+---
+
+# 20. AUDIT LOGS AND SECURITY
+
+Record important administrative and financial actions.
+
+Include:
+
+- User login.
+- Administrative login.
+- Profile changes.
+- Content changes.
+- Image changes.
+- Booking changes.
+- Pricing changes.
+- Financial changes.
+- Settlement approvals.
+- Payout execution.
+- Payout verification.
+- Permission changes.
+- Account suspension.
+
+Store:
+
+- Actor.
+- Action.
+- Affected record.
+- Timestamp.
+- Previous value where applicable.
+- New value where applicable.
+- Reason.
+- Related transaction.
+
+Use immutable or tamper-evident audit records for critical operations.
+
+---
+
+# 21. MEDIA LIBRARY
+
+Create a central Media Library.
+
+Allow administrators to:
+
+- Upload images.
+- Upload videos.
+- Upload documents.
+- Replace media.
+- Organize files.
+- Search.
+- Add descriptions.
+- Manage logos.
+- Manage public website images.
+- Manage educational stage images.
+- Manage app images.
+- Manage banners.
+- Review media usage.
+- Prevent accidental deletion of referenced assets.
+
+---
+
+# 22. GENERAL PLATFORM SETTINGS
+
+Allow authorized administrators to manage:
+
+- Platform name.
+- Logo.
+- Domain.
+- Languages.
+- Default language.
+- Currency.
+- Time zone.
+- Contact information.
+- Support email.
+- Support phone.
+- Registration settings.
+- Verification settings.
+- Password policies.
+- Notification settings.
+- Booking rules.
+- Cancellation rules.
+- Classroom settings.
+- File upload settings.
+- Subscription settings.
+- Maintenance mode.
+
+---
+
+# 23. DESIGN VERSIONING AND PUBLISHING
+
+The visual CMS must support:
+
+- Save draft.
+- Preview.
+- Publish.
+- Schedule publishing.
+- Unpublish.
+- Version history.
+- Restore previous version.
+- Compare versions.
+- Mobile preview.
+- Desktop preview.
+- Arabic preview.
+- English preview.
+
+Publishing changes to one application must not accidentally change other applications.
+
+Support separate publishing targets:
+
+- Public website.
+- Student application.
+- Teacher application.
+- Parent application.
+
+---
+
+# 24. BACKEND AND DATABASE ARCHITECTURE
+
+Build a complete backend.
+
+The backend must be the single source of truth for all important platform operations.
+
+Suggested database entities include:
+
+- Users.
+- Roles.
+- Permissions.
+- Students.
+- Teachers.
+- Parents.
+- Parent-child relationships.
+- Teacher verification documents.
+- Subjects.
+- Educational stages.
+- Grades.
+- Teacher subjects.
+- Teacher availability.
+- Lessons.
+- Group lessons.
+- Group participants.
+- Bookings.
+- Payments.
+- Payment transactions.
+- Refunds.
+- Teacher earnings ledger.
+- Settlement batches.
+- Settlement items.
+- Payouts.
+- Payout evidence.
+- Wallet details.
+- Attendance.
+- Homework.
+- Homework submissions.
+- Educational files.
+- Messages.
+- Notifications.
+- Reviews.
+- Support tickets.
+- Subscriptions.
+- CMS pages.
+- CMS sections.
+- CMS components.
+- Media assets.
+- Feature flags.
+- WhatsApp contacts.
+- WhatsApp consent records.
+- WhatsApp templates.
+- WhatsApp messages.
+- WhatsApp conversations.
+- AI knowledge base.
+- Automation rules.
+- Scheduled reminders.
+- Audit logs.
+- Configuration history.
+
+Use proper relational integrity and indexes.
+
+Implement secure APIs for each application.
+
+Use authorization checks on the backend, not only frontend visibility.
+
+---
+
+# 25. SECURITY AND DATA PROTECTION
+
+Implement:
+
+- Secure authentication.
+- Role-based authorization.
+- Password hashing.
+- Session protection.
+- Input validation.
+- Rate limiting.
+- CSRF protection where applicable.
+- Secure file uploads.
+- Sensitive data encryption.
+- Secure payment integration.
+- Webhook signature verification.
+- Database backups.
+- Audit trails.
+- Access logging.
+- Protection against unauthorized data access.
+
+Ensure that:
+
+- Students cannot access other students' private accounts.
+- Teachers cannot access administrative features.
+- Parents can only access authorized linked children.
+- Teachers can only access relevant students.
+- Financial operators cannot approve their own payouts.
+- AI cannot access unauthorized information.
+- Public visitors cannot access private dashboards.
+
+---
+
+# 26. MOBILE RESPONSIVE DESIGN
+
+Mobile-first implementation is mandatory.
+
+Build dedicated responsive layouts for:
+
+- Public homepage.
+- Student dashboard.
+- Teacher dashboard.
+- Parent dashboard.
+- Teacher discovery.
+- Booking.
+- Checkout.
+- Live classroom.
+- Teacher earnings.
+- Admin financial overview.
+
+Mobile navigation should use the approved design and appropriate bottom navigation where required.
+
+Desktop administration can use a professional sidebar layout.
+
+Do not merge the three user applications.
+
+---
+
+# 27. RECOMMENDED TECHNICAL INTEGRATIONS
+
+Select appropriate production-ready technologies.
+
+Possible architecture:
+
+- Frontend: React / Next.js.
+- Backend: Node.js / NestJS or an equivalent secure backend.
+- Database: PostgreSQL.
+- Realtime communication: WebSocket or an appropriate realtime provider.
+- Live classroom: WebRTC-based infrastructure or a managed video provider.
+- Payment processing: Paymob.
+- WhatsApp: Official Meta WhatsApp Business Cloud API.
+- AI: Secure LLM integration.
+- File storage: Secure object storage.
+- Background processing: Queue and scheduled job system.
+- Monitoring: Error tracking and system monitoring.
+
+These are proposed technologies, not a requirement to use every item exactly as written.
+
+Choose the architecture based on maintainability, security, scalability, and integration reliability.
+
+---
+
+# 28. IMPORTANT FINANCIAL WORKFLOW
+
+The teacher payout workflow must follow this exact business sequence:
+
+1. Student pays NEXORA through Paymob.
+2. NEXORA verifies the payment.
+3. NEXORA records the student payment.
+4. The system calculates the teacher's earnings.
+5. Eligible earnings enter the weekly settlement batch.
+6. Finance staff review the settlement.
+7. An authorized manager approves it.
+8. An authorized transfer operator performs the external transfer to the teacher's verified electronic wallet using an approved external method.
+9. The operator records the transfer reference and evidence.
+10. A separate reviewer verifies the payout.
+11. The payout becomes PAID only after successful verification.
+
+Paymob student payment processing must not be visually or technically represented as automatic teacher payouts.
+
+---
+
+# 29. IMPORTANT USER EXPERIENCE RULES
+
+1. Every role has an independent interface.
+2. Never mix student, teacher, and parent dashboards.
+3. Never show teacher prices or private profiles to visitors before login.
+4. Students can discover approved teachers after login.
+5. Parents can monitor linked children only.
+6. Teachers can manage their own teaching activities.
+7. Administrators control platform content and settings.
+8. Administrative access must remain separate from public navigation.
+9. Financial operations must be auditable.
+10. WhatsApp notifications must respect user consent.
+11. The approved visual identity must remain consistent.
+12. Arabic and English must work correctly.
+13. All interfaces must be responsive.
+14. All important actions must connect to real backend logic.
+15. Do not create fake buttons or simulated production workflows.
+
+---
+
+# 30. IMPLEMENTATION PHASES
+
+Develop the platform in organized phases.
+
+## Phase 1 — Foundation
+
+- Database.
+- Backend.
+- Authentication.
+- Roles and permissions.
+- Public website.
+- Registration.
+
+## Phase 2 — Three Applications
+
+- Student application.
+- Teacher application.
+- Parent application.
+- Independent dashboards.
+- Profiles.
+- Navigation.
+
+## Phase 3 — Educational Operations
+
+- Teacher discovery.
+- Booking.
+- Calendar.
+- Lessons.
+- Attendance.
+- Homework.
+- Learning materials.
+- Messaging.
+
+## Phase 4 — Payments and Finance
+
+- Paymob.
+- Transactions.
+- Teacher earnings ledger.
+- Settlement batches.
+- Approvals.
+- External payouts.
+- Payout verification.
+- Refunds.
+- Reconciliation.
+
+## Phase 5 — Live Classroom
+
+- Video.
+- Audio.
+- Whiteboard.
+- Screen sharing.
+- Chat.
+- File sharing.
+- Attendance.
+
+## Phase 6 — Administration
+
+- Admin dashboard.
+- CMS.
+- Visual page builder.
+- App customization.
+- User management.
+- Permissions.
+- Audit logs.
+- Reports.
+
+## Phase 7 — WhatsApp AI
+
+- Official WhatsApp connection.
+- Booking messages.
+- Daily summaries.
+- 24-hour reminders.
+- 60-minute reminders.
+- Cancellation notifications.
+- Rescheduling notifications.
+- AI conversations.
+- Knowledge base.
+- Staff handover.
+
+## Phase 8 — Testing and Launch
+
+- Functional testing.
+- Security testing.
+- Payment testing.
+- Financial reconciliation testing.
+- WhatsApp delivery testing.
+- Mobile testing.
+- RTL/LTR testing.
+- Performance testing.
+- Backup testing.
+- Production deployment.
+
+---
+
+# 31. FINAL ACCEPTANCE REQUIREMENTS
+
+Before delivery, verify the following:
+
+- The public website works.
+- Public visitors cannot access private information.
+- Registration supports all three account roles.
+- Each role redirects to its own application.
+- Student functions work independently.
+- Teacher functions work independently.
+- Parent functions work independently.
+- Parent-child linking is secure.
+- Booking works.
+- Paymob payments are verified.
+- Teacher earnings are calculated correctly.
+- Settlement approval works.
+- External payout recording works.
+- Payout verification works independently.
+- Refunds are recorded correctly.
+- The live classroom works.
+- Homework works.
+- Notifications work.
+- WhatsApp booking messages work.
+- Daily WhatsApp summaries work according to individual settings.
+- 24-hour reminders work.
+- 60-minute reminders work.
+- Cancellation alerts work.
+- Rescheduling alerts work.
+- AI answers only authorized questions.
+- Admin can manage public website content.
+- Admin can manage student interface content.
+- Admin can manage teacher interface content.
+- Admin can manage parent interface content.
+- Admin can manage roles and permissions.
+- Admin can review audit logs.
+- Design changes can be previewed before publishing.
+- Historical financial records cannot be silently deleted.
+- All interfaces are responsive.
+- Arabic RTL and English LTR work correctly.
+
+Do not consider the project complete merely because the pages look finished.
+
+The project is complete only when the required frontend, backend, database, integrations, workflows, permissions, and tests are implemented and verified.
+
+---
+
+# FINAL DIRECTIVE
+
+Build NEXORA as a complete, professional, scalable educational technology platform.
+
+Preserve the approved NEXORA visual identity and reference design.
+
+Keep the three applications completely independent:
+
+1. Student Application.
+2. Teacher Application.
+3. Parent Application.
+
+Keep the Admin Panel completely separate from public navigation and user applications.
+
+Provide the Super Admin with comprehensive control over configurable content, design, functionality, users, finances, settings, and platform operations.
+
+Integrate the complete financial settlement workflow and the NEXORA AI WhatsApp Assistant.
+
+Do not simplify the project into a basic educational website.
+
+Do not omit any listed feature.
+
+Do not invent integrations or financial workflows that contradict these specifications.
+
+Deliver a functional, secure, documented, production-ready platform with a professional mobile-first user experience.
+
+**NEXORA — Learn Without Borders.**
